@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Focus-AML%20%7C%20Fraud%20%7C%20KYC-0d1117?style=for-the-badge&labelColor=000000" />
   <img src="https://img.shields.io/badge/Code-Python%20%7C%20SQL-0d1117?style=for-the-badge&logo=python&logoColor=ffffff&labelColor=000000" />
   <img src="https://img.shields.io/badge/Platforms-Linux%20%7C%20Windows-0d1117?style=for-the-badge&logo=linux&logoColor=ffffff&labelColor=000000" />
-  <img src="https://img.shields.io/badge/Project-FMRTF%20Codex-0d1117?style=for-the-badge&labelColor=000000" />
+  <img src="https://img.shields.io/badge/Project-FMRTF-0d1117?style=for-the-badge&labelColor=000000" />
 </p>
 
 <br/>
